@@ -1,0 +1,466 @@
+,Diagnosis,quarter,Minutes,patient count,avg minutes
+0,Adjustment Disorder,2019Q1,16564,20,828.2
+1,Adjustment Disorder,2019Q2,18245,24,760.2083333333334
+2,Adjustment Disorder,2019Q3,30415,34,894.5588235294117
+3,Adjustment Disorder,2019Q4,35361,38,930.5526315789474
+4,Adjustment Disorder,2020Q1,29254,37,790.6486486486486
+5,Adjustment Disorder,2020Q2,28037,35,801.0571428571428
+6,Adjustment Disorder,2020Q3,25946,35,741.3142857142857
+7,Adjustment Disorder,2020Q4,18692,34,549.7647058823529
+8,Antisocial Personality Disorder,2019Q1,1047,2,523.5
+9,Antisocial Personality Disorder,2019Q2,716,2,358.0
+10,Antisocial Personality Disorder,2019Q3,2215,3,738.3333333333334
+11,Antisocial Personality Disorder,2019Q4,1530,3,510.0
+12,Antisocial Personality Disorder,2020Q1,3085,4,771.25
+13,Antisocial Personality Disorder,2020Q2,1430,5,286.0
+14,Antisocial Personality Disorder,2020Q3,2075,3,691.6666666666666
+15,Antisocial Personality Disorder,2020Q4,1955,3,651.6666666666666
+16,Anxiety Disorders-Other,2019Q1,92559,109,849.1651376146789
+17,Anxiety Disorders-Other,2019Q2,96053,126,762.3253968253969
+18,Anxiety Disorders-Other,2019Q3,99871,138,723.7028985507246
+19,Anxiety Disorders-Other,2019Q4,135611,168,807.2083333333334
+20,Anxiety Disorders-Other,2020Q1,122299,174,702.8678160919541
+21,Anxiety Disorders-Other,2020Q2,113552,179,634.3687150837989
+22,Anxiety Disorders-Other,2020Q3,95575,177,539.9717514124294
+23,Anxiety Disorders-Other,2020Q4,85123,163,522.2269938650306
+24,Attention-Deficit/Hyperactivity Disorder,2019Q1,261044,377,692.4244031830239
+25,Attention-Deficit/Hyperactivity Disorder,2019Q2,327598,434,754.8341013824885
+26,Attention-Deficit/Hyperactivity Disorder,2019Q3,348007,510,682.3666666666667
+27,Attention-Deficit/Hyperactivity Disorder,2019Q4,404604,609,664.3743842364532
+28,Attention-Deficit/Hyperactivity Disorder,2020Q1,428919,634,676.5283911671925
+29,Attention-Deficit/Hyperactivity Disorder,2020Q2,388564,630,616.7682539682539
+30,Attention-Deficit/Hyperactivity Disorder,2020Q3,301252,622,484.32797427652736
+31,Attention-Deficit/Hyperactivity Disorder,2020Q4,250233,577,433.6793760831889
+32,Autism Spectrum Disorder,2019Q1,389555,627,621.2998405103668
+33,Autism Spectrum Disorder,2019Q2,467117,712,656.063202247191
+34,Autism Spectrum Disorder,2019Q3,481472,824,584.3106796116505
+35,Autism Spectrum Disorder,2019Q4,593652,1012,586.6126482213439
+36,Autism Spectrum Disorder,2020Q1,587910,1058,555.6805293005671
+37,Autism Spectrum Disorder,2020Q2,523050,1053,496.7236467236467
+38,Autism Spectrum Disorder,2020Q3,424625,1021,415.8912830558276
+39,Autism Spectrum Disorder,2020Q4,348701,954,365.5146750524109
+40,Bipolar and Related Disorders,2019Q1,172771,205,842.7853658536585
+41,Bipolar and Related Disorders,2019Q2,164610,207,795.2173913043479
+42,Bipolar and Related Disorders,2019Q3,156973,231,679.5367965367965
+43,Bipolar and Related Disorders,2019Q4,195842,276,709.572463768116
+44,Bipolar and Related Disorders,2020Q1,208966,291,718.0962199312714
+45,Bipolar and Related Disorders,2020Q2,199193,295,675.2305084745763
+46,Bipolar and Related Disorders,2020Q3,171553,291,589.5292096219931
+47,Bipolar and Related Disorders,2020Q4,131849,273,482.96336996337
+48,Borderline Personality Disorder,2019Q1,33956,55,617.3818181818182
+49,Borderline Personality Disorder,2019Q2,47338,60,788.9666666666667
+50,Borderline Personality Disorder,2019Q3,56850,70,812.1428571428571
+51,Borderline Personality Disorder,2019Q4,88785,73,1216.2328767123288
+52,Borderline Personality Disorder,2020Q1,59059,76,777.0921052631579
+53,Borderline Personality Disorder,2020Q2,58722,77,762.6233766233767
+54,Borderline Personality Disorder,2020Q3,49736,77,645.922077922078
+55,Borderline Personality Disorder,2020Q4,48722,76,641.078947368421
+56,Conduct Disorder,2019Q1,25594,26,984.3846153846154
+57,Conduct Disorder,2019Q2,23876,35,682.1714285714286
+58,Conduct Disorder,2019Q3,37379,40,934.475
+59,Conduct Disorder,2019Q4,34634,42,824.6190476190476
+60,Conduct Disorder,2020Q1,30949,44,703.3863636363636
+61,Conduct Disorder,2020Q2,27832,43,647.2558139534884
+62,Conduct Disorder,2020Q3,25234,46,548.5652173913044
+63,Conduct Disorder,2020Q4,19981,43,464.6744186046512
+64,Delusional Disorder,2019Q1,5061,4,1265.25
+65,Delusional Disorder,2019Q2,2012,3,670.6666666666666
+66,Delusional Disorder,2019Q3,1260,5,252.0
+67,Delusional Disorder,2019Q4,581,4,145.25
+68,Delusional Disorder,2020Q1,3325,6,554.1666666666666
+69,Delusional Disorder,2020Q2,4834,6,805.6666666666666
+70,Delusional Disorder,2020Q3,5814,5,1162.8
+71,Delusional Disorder,2020Q4,2555,5,511.0
+72,Depressive Disorders-Other,2019Q1,72285,102,708.6764705882352
+73,Depressive Disorders-Other,2019Q2,69447,113,614.5752212389381
+74,Depressive Disorders-Other,2019Q3,86412,125,691.296
+75,Depressive Disorders-Other,2019Q4,116294,138,842.7101449275362
+76,Depressive Disorders-Other,2020Q1,96587,144,670.7430555555555
+77,Depressive Disorders-Other,2020Q2,90536,148,611.7297297297297
+78,Depressive Disorders-Other,2020Q3,84785,142,597.0774647887324
+79,Depressive Disorders-Other,2020Q4,77010,131,587.8625954198474
+80,Disinhibited Social Engagement Disorder,2019Q2,295,1,295.0
+81,Disinhibited Social Engagement Disorder,2019Q3,920,2,460.0
+82,Disinhibited Social Engagement Disorder,2019Q4,1363,3,454.3333333333333
+83,Disinhibited Social Engagement Disorder,2020Q1,1700,3,566.6666666666666
+84,Disinhibited Social Engagement Disorder,2020Q2,1635,3,545.0
+85,Disinhibited Social Engagement Disorder,2020Q3,571,3,190.33333333333334
+86,Disinhibited Social Engagement Disorder,2020Q4,544,3,181.33333333333334
+87,Disruptive Impulse Control Disorders-Other,2019Q1,65970,109,605.2293577981651
+88,Disruptive Impulse Control Disorders-Other,2019Q2,60960,113,539.4690265486726
+89,Disruptive Impulse Control Disorders-Other,2019Q3,77236,125,617.888
+90,Disruptive Impulse Control Disorders-Other,2019Q4,82717,139,595.0863309352518
+91,Disruptive Impulse Control Disorders-Other,2020Q1,81769,150,545.1266666666667
+92,Disruptive Impulse Control Disorders-Other,2020Q2,73380,151,485.96026490066225
+93,Disruptive Impulse Control Disorders-Other,2020Q3,61845,140,441.75
+94,Disruptive Impulse Control Disorders-Other,2020Q4,49652,129,384.8992248062016
+95,Disruptive Mood Dysregulation Disorder,2019Q1,32775,47,697.3404255319149
+96,Disruptive Mood Dysregulation Disorder,2019Q2,35868,58,618.4137931034483
+97,Disruptive Mood Dysregulation Disorder,2019Q3,43425,64,678.515625
+98,Disruptive Mood Dysregulation Disorder,2019Q4,58825,82,717.3780487804878
+99,Disruptive Mood Dysregulation Disorder,2020Q1,69893,86,812.7093023255813
+100,Disruptive Mood Dysregulation Disorder,2020Q2,57388,84,683.1904761904761
+101,Disruptive Mood Dysregulation Disorder,2020Q3,43960,90,488.44444444444446
+102,Disruptive Mood Dysregulation Disorder,2020Q4,28871,81,356.4320987654321
+103,Excoriation (Skin Picking) Disorder,2019Q1,595,3,198.33333333333334
+104,Excoriation (Skin Picking) Disorder,2019Q2,450,3,150.0
+105,Excoriation (Skin Picking) Disorder,2019Q3,4485,4,1121.25
+106,Excoriation (Skin Picking) Disorder,2019Q4,2285,4,571.25
+107,Excoriation (Skin Picking) Disorder,2020Q1,1580,4,395.0
+108,Excoriation (Skin Picking) Disorder,2020Q2,960,4,240.0
+109,Excoriation (Skin Picking) Disorder,2020Q3,2167,6,361.1666666666667
+110,Excoriation (Skin Picking) Disorder,2020Q4,2133,6,355.5
+111,Generalized Anxiety Disorder,2019Q1,58604,100,586.04
+112,Generalized Anxiety Disorder,2019Q2,77416,111,697.4414414414415
+113,Generalized Anxiety Disorder,2019Q3,78294,132,593.1363636363636
+114,Generalized Anxiety Disorder,2019Q4,101108,166,609.0843373493976
+115,Generalized Anxiety Disorder,2020Q1,100968,178,567.2359550561798
+116,Generalized Anxiety Disorder,2020Q2,109191,175,623.9485714285714
+117,Generalized Anxiety Disorder,2020Q3,96487,173,557.7283236994219
+118,Generalized Anxiety Disorder,2020Q4,83654,164,510.0853658536585
+119,Intellectual disability w/ other,2019Q4,2203,8,275.375
+120,Intellectual disability w/ other,2020Q1,2000,9,222.22222222222223
+121,Intellectual disability w/ other,2020Q2,5144,9,571.5555555555555
+122,Intellectual disability w/ other,2020Q3,4963,10,496.3
+123,Intellectual disability w/ other,2020Q4,3219,10,321.9
+124,Intermittent Explosive Disorder,2019Q1,58404,99,589.939393939394
+125,Intermittent Explosive Disorder,2019Q2,68255,109,626.1926605504588
+126,Intermittent Explosive Disorder,2019Q3,66185,122,542.5
+127,Intermittent Explosive Disorder,2019Q4,90683,140,647.7357142857143
+128,Intermittent Explosive Disorder,2020Q1,86808,144,602.8333333333334
+129,Intermittent Explosive Disorder,2020Q2,72595,140,518.5357142857143
+130,Intermittent Explosive Disorder,2020Q3,66664,140,476.1714285714286
+131,Intermittent Explosive Disorder,2020Q4,48019,130,369.37692307692305
+132,Major Depressive Disorder,2019Q1,67658,91,743.4945054945055
+133,Major Depressive Disorder,2019Q2,91041,106,858.877358490566
+134,Major Depressive Disorder,2019Q3,97753,123,794.739837398374
+135,Major Depressive Disorder,2019Q4,122870,148,830.2027027027027
+136,Major Depressive Disorder,2020Q1,100852,156,646.4871794871794
+137,Major Depressive Disorder,2020Q2,117439,148,793.5067567567568
+138,Major Depressive Disorder,2020Q3,108358,147,737.1292517006802
+139,Major Depressive Disorder,2020Q4,84866,136,624.0147058823529
+140,Mood disorder w/ other,2019Q1,14527,18,807.0555555555555
+141,Mood disorder w/ other,2019Q2,17471,22,794.1363636363636
+142,Mood disorder w/ other,2019Q3,20086,26,772.5384615384615
+143,Mood disorder w/ other,2019Q4,25135,34,739.2647058823529
+144,Mood disorder w/ other,2020Q1,30027,34,883.1470588235294
+145,Mood disorder w/ other,2020Q2,29802,33,903.0909090909091
+146,Mood disorder w/ other,2020Q3,18372,27,680.4444444444445
+147,Mood disorder w/ other,2020Q4,10141,25,405.64
+148,Narcissistic Personality Disorder,2019Q2,2125,2,1062.5
+149,Narcissistic Personality Disorder,2019Q3,4070,2,2035.0
+150,Narcissistic Personality Disorder,2019Q4,786,2,393.0
+151,Narcissistic Personality Disorder,2020Q1,280,2,140.0
+152,Narcissistic Personality Disorder,2020Q2,1238,2,619.0
+153,Narcissistic Personality Disorder,2020Q3,451,2,225.5
+154,Narcissistic Personality Disorder,2020Q4,524,2,262.0
+155,Neurocognitive Disorders-Other,2019Q1,5231,6,871.8333333333334
+156,Neurocognitive Disorders-Other,2019Q2,4898,7,699.7142857142857
+157,Neurocognitive Disorders-Other,2019Q3,4919,10,491.9
+158,Neurocognitive Disorders-Other,2019Q4,6237,11,567.0
+159,Neurocognitive Disorders-Other,2020Q1,5026,11,456.90909090909093
+160,Neurocognitive Disorders-Other,2020Q2,3781,11,343.72727272727275
+161,Neurocognitive Disorders-Other,2020Q3,2815,10,281.5
+162,Neurocognitive Disorders-Other,2020Q4,3025,9,336.1111111111111
+163,Obsessive Compulsive Disorder,2019Q1,82657,109,758.3211009174312
+164,Obsessive Compulsive Disorder,2019Q2,80006,121,661.2066115702479
+165,Obsessive Compulsive Disorder,2019Q3,91143,132,690.4772727272727
+166,Obsessive Compulsive Disorder,2019Q4,109254,159,687.1320754716982
+167,Obsessive Compulsive Disorder,2020Q1,101271,172,588.7848837209302
+168,Obsessive Compulsive Disorder,2020Q2,102905,172,598.2848837209302
+169,Obsessive Compulsive Disorder,2020Q3,94876,175,542.1485714285715
+170,Obsessive Compulsive Disorder,2020Q4,77999,161,484.46583850931677
+171,Oppositional Defiant Disorder,2019Q1,76264,88,866.6363636363636
+172,Oppositional Defiant Disorder,2019Q2,97361,108,901.4907407407408
+173,Oppositional Defiant Disorder,2019Q3,103832,121,858.1157024793389
+174,Oppositional Defiant Disorder,2019Q4,104267,147,709.2993197278912
+175,Oppositional Defiant Disorder,2020Q1,113902,155,734.8516129032258
+176,Oppositional Defiant Disorder,2020Q2,97700,152,642.7631578947369
+177,Oppositional Defiant Disorder,2020Q3,69032,153,451.18954248366015
+178,Oppositional Defiant Disorder,2020Q4,54385,136,399.8897058823529
+179,Other: Apraxia,2019Q1,1485,1,1485.0
+180,Other: Apraxia,2019Q2,264,1,264.0
+181,Other: Apraxia,2019Q3,950,2,475.0
+182,Other: Apraxia,2019Q4,475,2,237.5
+183,Other: Apraxia,2020Q1,1165,2,582.5
+184,Other: Apraxia,2020Q2,905,2,452.5
+185,Other: Apraxia,2020Q3,397,2,198.5
+186,Other: Apraxia,2020Q4,528,2,264.0
+187,Other: Down Syndrome,2019Q4,1485,2,742.5
+188,Other: Down Syndrome,2020Q1,1470,2,735.0
+189,Other: Down Syndrome,2020Q2,765,2,382.5
+190,Other: Down Syndrome,2020Q3,200,2,100.0
+191,Other: Down Syndrome,2020Q4,385,2,192.5
+192,Other: Gender Dysphoria,2019Q1,2900,2,1450.0
+193,Other: Gender Dysphoria,2019Q2,1545,2,772.5
+194,Other: Gender Dysphoria,2019Q3,4772,2,2386.0
+195,Other: Gender Dysphoria,2019Q4,2740,2,1370.0
+196,Other: Gender Dysphoria,2020Q1,1225,2,612.5
+197,Other: Gender Dysphoria,2020Q2,1170,2,585.0
+198,Other: Gender Dysphoria,2020Q3,570,2,285.0
+199,Other: Gender Dysphoria,2020Q4,783,2,391.5
+200,Other: Impulse Control Disorder,2019Q1,10377,13,798.2307692307693
+201,Other: Impulse Control Disorder,2019Q2,13670,16,854.375
+202,Other: Impulse Control Disorder,2019Q3,11591,21,551.952380952381
+203,Other: Impulse Control Disorder,2019Q4,10840,20,542.0
+204,Other: Impulse Control Disorder,2020Q1,14013,21,667.2857142857143
+205,Other: Impulse Control Disorder,2020Q2,9478,21,451.3333333333333
+206,Other: Impulse Control Disorder,2020Q3,8130,19,427.89473684210526
+207,Other: Impulse Control Disorder,2020Q4,7197,21,342.7142857142857
+208,Other: Impulse Control Disorder NOS,2019Q1,1168,2,584.0
+209,Other: Impulse Control Disorder NOS,2019Q2,2210,2,1105.0
+210,Other: Impulse Control Disorder NOS,2019Q3,954,2,477.0
+211,Other: Impulse Control Disorder NOS,2019Q4,806,2,403.0
+212,Other: Impulse Control Disorder NOS,2020Q1,1375,2,687.5
+213,Other: Impulse Control Disorder NOS,2020Q2,329,2,164.5
+214,Other: Impulse Control Disorder NOS,2020Q3,849,2,424.5
+215,Other: Impulse Control Disorder NOS,2020Q4,510,2,255.0
+216,Other: Impulse control disorder,2019Q1,686,1,686.0
+217,Other: Impulse control disorder,2019Q2,1675,2,837.5
+218,Other: Impulse control disorder,2019Q3,7297,4,1824.25
+219,Other: Impulse control disorder,2019Q4,7325,4,1831.25
+220,Other: Impulse control disorder,2020Q1,3889,4,972.25
+221,Other: Impulse control disorder,2020Q2,2134,4,533.5
+222,Other: Impulse control disorder,2020Q3,1841,4,460.25
+223,Other: Impulse control disorder,2020Q4,4464,4,1116.0
+224,Other: PICA,2019Q1,5446,9,605.1111111111111
+225,Other: PICA,2019Q2,6243,10,624.3
+226,Other: PICA,2019Q3,6129,11,557.1818181818181
+227,Other: PICA,2019Q4,6378,12,531.5
+228,Other: PICA,2020Q1,6510,13,500.7692307692308
+229,Other: PICA,2020Q2,6126,13,471.2307692307692
+230,Other: PICA,2020Q3,3178,12,264.8333333333333
+231,Other: PICA,2020Q4,4105,12,342.0833333333333
+232,Other: Paraphilia,2019Q1,90,1,90.0
+233,Other: Paraphilia,2019Q2,120,1,120.0
+234,Other: Paraphilia,2019Q3,1645,2,822.5
+235,Other: Paraphilia,2019Q4,1900,2,950.0
+236,Other: Paraphilia,2020Q1,1040,2,520.0
+237,Other: Paraphilia,2020Q2,360,2,180.0
+238,Other: Paraphilia,2020Q3,824,2,412.0
+239,Other: Paraphilia,2020Q4,454,2,227.0
+240,Other: Personality Disorder,2019Q2,1450,2,725.0
+241,Other: Personality Disorder,2019Q3,1110,2,555.0
+242,Other: Personality Disorder,2019Q4,1265,2,632.5
+243,Other: Personality Disorder,2020Q1,600,2,300.0
+244,Other: Personality Disorder,2020Q2,765,2,382.5
+245,Other: Personality Disorder,2020Q3,300,2,150.0
+246,Other: Personality Disorder,2020Q4,75,2,37.5
+247,Other: Personality Disorder NOS,2019Q1,1435,1,1435.0
+248,Other: Personality Disorder NOS,2019Q2,800,1,800.0
+249,Other: Personality Disorder NOS,2019Q3,45,1,45.0
+250,Other: Personality Disorder NOS,2019Q4,232,1,232.0
+251,Other: Personality Disorder NOS,2020Q1,320,1,320.0
+252,Other: Personality Disorder NOS,2020Q2,115,1,115.0
+253,Other: Personality Disorder NOS,2020Q3,230,2,115.0
+254,Other: Personality Disorder NOS,2020Q4,150,1,150.0
+255,Other: Pervasive Developmental Disorder,2019Q1,225,1,225.0
+256,Other: Pervasive Developmental Disorder,2019Q2,130,1,130.0
+257,Other: Pervasive Developmental Disorder,2019Q3,30,1,30.0
+258,Other: Pervasive Developmental Disorder,2019Q4,465,2,232.5
+259,Other: Pervasive Developmental Disorder,2020Q1,345,3,115.0
+260,Other: Pervasive Developmental Disorder,2020Q2,345,3,115.0
+261,Other: Pervasive Developmental Disorder,2020Q3,360,2,180.0
+262,Other: Pervasive Developmental Disorder,2020Q4,195,2,97.5
+263,Other: Phonological Disorder,2019Q1,1120,2,560.0
+264,Other: Phonological Disorder,2019Q2,1280,2,640.0
+265,Other: Phonological Disorder,2019Q3,895,2,447.5
+266,Other: Phonological Disorder,2019Q4,2075,2,1037.5
+267,Other: Phonological Disorder,2020Q1,635,2,317.5
+268,Other: Phonological Disorder,2020Q2,660,2,330.0
+269,Other: Phonological Disorder,2020Q3,410,2,205.0
+270,Other: Phonological Disorder,2020Q4,535,2,267.5
+271,Other: Pica,2019Q1,40,1,40.0
+272,Other: Pica,2019Q2,1827,3,609.0
+273,Other: Pica,2019Q3,1345,3,448.3333333333333
+274,Other: Pica,2019Q4,1125,4,281.25
+275,Other: Pica,2020Q1,1272,4,318.0
+276,Other: Pica,2020Q2,904,4,226.0
+277,Other: Pica,2020Q3,423,4,105.75
+278,Other: Pica,2020Q4,634,4,158.5
+279,Other: Pseudo Seizures,2019Q2,840,1,840.0
+280,Other: Pseudo Seizures,2019Q3,90,1,90.0
+281,Other: Pseudo Seizures,2019Q4,530,2,265.0
+282,Other: Pseudo Seizures,2020Q1,4962,2,2481.0
+283,Other: Pseudo Seizures,2020Q2,5332,2,2666.0
+284,Other: Pseudo Seizures,2020Q3,2072,2,1036.0
+285,Other: Pseudo Seizures,2020Q4,1163,1,1163.0
+286,Other: Psychosis,2019Q1,120,1,120.0
+287,Other: Psychosis,2019Q2,1035,3,345.0
+288,Other: Psychosis,2019Q3,2045,3,681.6666666666666
+289,Other: Psychosis,2019Q4,1405,2,702.5
+290,Other: Psychosis,2020Q1,1659,3,553.0
+291,Other: Psychosis,2020Q2,327,3,109.0
+292,Other: Psychosis,2020Q3,1065,3,355.0
+293,Other: Psychosis,2020Q4,527,3,175.66666666666666
+294,Other: Psychosis NOS,2019Q2,840,1,840.0
+295,Other: Psychosis NOS,2019Q3,90,1,90.0
+296,Other: Psychosis NOS,2019Q4,1290,2,645.0
+297,Other: Psychosis NOS,2020Q1,1745,2,872.5
+298,Other: Psychosis NOS,2020Q2,690,2,345.0
+299,Other: Psychosis NOS,2020Q3,195,2,97.5
+300,Other: Psychosis NOS,2020Q4,90,1,90.0
+301,Other: Psychotic Disorder,2019Q1,1223,2,611.5
+302,Other: Psychotic Disorder,2019Q2,2547,2,1273.5
+303,Other: Psychotic Disorder,2019Q3,1275,2,637.5
+304,Other: Psychotic Disorder,2019Q4,875,2,437.5
+305,Other: Psychotic Disorder,2020Q1,482,2,241.0
+306,Other: Psychotic Disorder,2020Q2,1618,4,404.5
+307,Other: Psychotic Disorder,2020Q3,3291,4,822.75
+308,Other: Psychotic Disorder,2020Q4,1454,4,363.5
+309,Other: Psychotic Disorder NOS,2019Q1,1530,2,765.0
+310,Other: Psychotic Disorder NOS,2019Q2,290,2,145.0
+311,Other: Psychotic Disorder NOS,2019Q3,270,2,135.0
+312,Other: Psychotic Disorder NOS,2019Q4,258,2,129.0
+313,Other: Psychotic Disorder NOS,2020Q1,345,2,172.5
+314,Other: Psychotic Disorder NOS,2020Q2,110,2,55.0
+315,Other: Psychotic Disorder NOS,2020Q3,75,1,75.0
+316,Other: Psychotic Disorder NOS,2020Q4,255,1,255.0
+317,Other: Sensory Processing Disorder,2019Q3,1140,2,570.0
+318,Other: Sensory Processing Disorder,2019Q4,1186,2,593.0
+319,Other: Sensory Processing Disorder,2020Q1,1985,2,992.5
+320,Other: Sensory Processing Disorder,2020Q2,1000,2,500.0
+321,Other: Sensory Processing Disorder,2020Q3,771,2,385.5
+322,Other: Sensory Processing Disorder,2020Q4,308,2,154.0
+323,Other: Specific Learning D/O in Mathematics,2019Q1,1025,2,512.5
+324,Other: Specific Learning D/O in Mathematics,2019Q2,636,2,318.0
+325,Other: Specific Learning D/O in Mathematics,2019Q3,1245,2,622.5
+326,Other: Specific Learning D/O in Mathematics,2019Q4,715,2,357.5
+327,Other: Specific Learning D/O in Mathematics,2020Q1,240,2,120.0
+328,Other: Specific Learning D/O in Mathematics,2020Q2,425,2,212.5
+329,Other: Specific Learning D/O in Mathematics,2020Q3,285,2,142.5
+330,Other: Specific Learning D/O in Mathematics,2020Q4,437,2,218.5
+331,Other: impulse control disorder,2019Q3,740,1,740.0
+332,Other: impulse control disorder,2019Q4,1091,2,545.5
+333,Other: impulse control disorder,2020Q1,2595,3,865.0
+334,Other: impulse control disorder,2020Q2,1285,3,428.3333333333333
+335,Other: impulse control disorder,2020Q3,1328,3,442.6666666666667
+336,Other: impulse control disorder,2020Q4,2430,3,810.0
+337,Panic Disorder,2019Q1,502,2,251.0
+338,Panic Disorder,2019Q2,786,3,262.0
+339,Panic Disorder,2019Q3,429,3,143.0
+340,Panic Disorder,2019Q4,5220,8,652.5
+341,Panic Disorder,2020Q1,5906,9,656.2222222222222
+342,Panic Disorder,2020Q2,5226,9,580.6666666666666
+343,Panic Disorder,2020Q3,4015,9,446.1111111111111
+344,Panic Disorder,2020Q4,4686,7,669.4285714285714
+345,Paranoid Personality Disorder,2019Q1,3064,4,766.0
+346,Paranoid Personality Disorder,2019Q2,2607,4,651.75
+347,Paranoid Personality Disorder,2019Q3,1670,3,556.6666666666666
+348,Paranoid Personality Disorder,2019Q4,1665,3,555.0
+349,Paranoid Personality Disorder,2020Q1,1590,3,530.0
+350,Paranoid Personality Disorder,2020Q2,500,3,166.66666666666666
+351,Paranoid Personality Disorder,2020Q3,936,4,234.0
+352,Paranoid Personality Disorder,2020Q4,2141,4,535.25
+353,Parkinson's,2019Q1,660,1,660.0
+354,Parkinson's,2019Q2,420,1,420.0
+355,Parkinson's,2019Q3,600,1,600.0
+356,Parkinson's,2019Q4,955,2,477.5
+357,Parkinson's,2020Q1,210,2,105.0
+358,Parkinson's,2020Q2,634,2,317.0
+359,Parkinson's,2020Q3,825,2,412.5
+360,Parkinson's,2020Q4,410,2,205.0
+361,Posttraumatic Stress Disorder,2019Q1,85984,106,811.1698113207547
+362,Posttraumatic Stress Disorder,2019Q2,94738,123,770.2276422764228
+363,Posttraumatic Stress Disorder,2019Q3,104234,140,744.5285714285715
+364,Posttraumatic Stress Disorder,2019Q4,121545,160,759.65625
+365,Posttraumatic Stress Disorder,2020Q1,128286,168,763.6071428571429
+366,Posttraumatic Stress Disorder,2020Q2,132637,169,784.8343195266273
+367,Posttraumatic Stress Disorder,2020Q3,110253,163,676.398773006135
+368,Posttraumatic Stress Disorder,2020Q4,88421,158,559.626582278481
+369,Reactive Attachment Disorder,2019Q1,11465,16,716.5625
+370,Reactive Attachment Disorder,2019Q2,15289,18,849.3888888888889
+371,Reactive Attachment Disorder,2019Q3,15239,24,634.9583333333334
+372,Reactive Attachment Disorder,2019Q4,23115,28,825.5357142857143
+373,Reactive Attachment Disorder,2020Q1,17173,27,636.0370370370371
+374,Reactive Attachment Disorder,2020Q2,15394,27,570.1481481481482
+375,Reactive Attachment Disorder,2020Q3,14799,25,591.96
+376,Reactive Attachment Disorder,2020Q4,12482,23,542.695652173913
+377,Schizoaffective Disorder,2019Q1,71339,95,750.9368421052632
+378,Schizoaffective Disorder,2019Q2,72836,106,687.1320754716982
+379,Schizoaffective Disorder,2019Q3,90103,118,763.5847457627119
+380,Schizoaffective Disorder,2019Q4,102016,129,790.8217054263566
+381,Schizoaffective Disorder,2020Q1,107953,134,805.6194029850747
+382,Schizoaffective Disorder,2020Q2,85529,138,619.7753623188406
+383,Schizoaffective Disorder,2020Q3,75667,137,552.3138686131387
+384,Schizoaffective Disorder,2020Q4,59572,125,476.576
+385,Schizophrenia,2019Q1,34715,56,619.9107142857143
+386,Schizophrenia,2019Q2,38288,58,660.1379310344828
+387,Schizophrenia,2019Q3,51930,70,741.8571428571429
+388,Schizophrenia,2019Q4,57811,87,664.4942528735633
+389,Schizophrenia,2020Q1,47736,89,536.3595505617977
+390,Schizophrenia,2020Q2,47279,86,549.7558139534884
+391,Schizophrenia,2020Q3,39522,82,481.9756097560976
+392,Schizophrenia,2020Q4,32600,77,423.3766233766234
+393,Schizophrenia Spectrum Disorders-Other:,2019Q1,26515,41,646.7073170731708
+394,Schizophrenia Spectrum Disorders-Other:,2019Q2,23880,41,582.439024390244
+395,Schizophrenia Spectrum Disorders-Other:,2019Q3,25895,43,602.2093023255813
+396,Schizophrenia Spectrum Disorders-Other:,2019Q4,22058,43,512.9767441860465
+397,Schizophrenia Spectrum Disorders-Other:,2020Q1,28240,46,613.9130434782609
+398,Schizophrenia Spectrum Disorders-Other:,2020Q2,17538,47,373.1489361702128
+399,Schizophrenia Spectrum Disorders-Other:,2020Q3,19111,44,434.34090909090907
+400,Schizophrenia Spectrum Disorders-Other:,2020Q4,16851,45,374.46666666666664
+401,Separation Anxiety Disorder,2019Q1,2837,2,1418.5
+402,Separation Anxiety Disorder,2019Q2,1600,2,800.0
+403,Separation Anxiety Disorder,2019Q3,2484,4,621.0
+404,Separation Anxiety Disorder,2019Q4,3615,5,723.0
+405,Separation Anxiety Disorder,2020Q1,7350,6,1225.0
+406,Separation Anxiety Disorder,2020Q2,3972,6,662.0
+407,Separation Anxiety Disorder,2020Q3,3644,6,607.3333333333334
+408,Separation Anxiety Disorder,2020Q4,2461,6,410.1666666666667
+409,Social Anxiety Disorder,2019Q1,1655,5,331.0
+410,Social Anxiety Disorder,2019Q2,1540,5,308.0
+411,Social Anxiety Disorder,2019Q3,1490,5,298.0
+412,Social Anxiety Disorder,2019Q4,1927,5,385.4
+413,Social Anxiety Disorder,2020Q1,2835,7,405.0
+414,Social Anxiety Disorder,2020Q2,2600,7,371.42857142857144
+415,Social Anxiety Disorder,2020Q3,3267,7,466.7142857142857
+416,Social Anxiety Disorder,2020Q4,1423,6,237.16666666666666
+417,Specific Phobia,2019Q1,600,2,300.0
+418,Specific Phobia,2019Q2,404,2,202.0
+419,Specific Phobia,2019Q3,215,2,107.5
+420,Specific Phobia,2019Q4,1258,3,419.3333333333333
+421,Specific Phobia,2020Q1,520,3,173.33333333333334
+422,Specific Phobia,2020Q2,1440,3,480.0
+423,Specific Phobia,2020Q3,3255,3,1085.0
+424,Specific Phobia,2020Q4,624,3,208.0
+425,Stereotypic Movement Disorders,2019Q1,390,1,390.0
+426,Stereotypic Movement Disorders,2019Q2,105,1,105.0
+427,Stereotypic Movement Disorders,2019Q3,375,1,375.0
+428,Stereotypic Movement Disorders,2019Q4,185,2,92.5
+429,Stereotypic Movement Disorders,2020Q1,395,2,197.5
+430,Stereotypic Movement Disorders,2020Q2,420,2,210.0
+431,Stereotypic Movement Disorders,2020Q3,130,1,130.0
+432,Stereotypic Movement Disorders,2020Q4,195,1,195.0
+433,Substance Abuse Disorders,2019Q1,407,2,203.5
+434,Substance Abuse Disorders,2019Q2,491,2,245.5
+435,Substance Abuse Disorders,2019Q3,4160,5,832.0
+436,Substance Abuse Disorders,2019Q4,4305,7,615.0
+437,Substance Abuse Disorders,2020Q1,4700,8,587.5
+438,Substance Abuse Disorders,2020Q2,13020,8,1627.5
+439,Substance Abuse Disorders,2020Q3,7308,8,913.5
+440,Substance Abuse Disorders,2020Q4,4448,8,556.0
+441,Tic Disorders,2019Q1,7147,16,446.6875
+442,Tic Disorders,2019Q2,6449,16,403.0625
+443,Tic Disorders,2019Q3,8351,17,491.2352941176471
+444,Tic Disorders,2019Q4,8902,18,494.55555555555554
+445,Tic Disorders,2020Q1,9810,18,545.0
+446,Tic Disorders,2020Q2,8445,20,422.25
+447,Tic Disorders,2020Q3,9041,21,430.5238095238095
+448,Tic Disorders,2020Q4,12146,20,607.3
+449,Traumatic Brain Injury,2019Q1,13871,22,630.5
+450,Traumatic Brain Injury,2019Q2,18859,22,857.2272727272727
+451,Traumatic Brain Injury,2019Q3,24263,26,933.1923076923077
+452,Traumatic Brain Injury,2019Q4,35585,30,1186.1666666666667
+453,Traumatic Brain Injury,2020Q1,29411,31,948.741935483871
+454,Traumatic Brain Injury,2020Q2,25849,32,807.78125
+455,Traumatic Brain Injury,2020Q3,20462,29,705.5862068965517
+456,Traumatic Brain Injury,2020Q4,17710,28,632.5
+457,Trichotillomania (Hair Pulling) Disorder,2019Q1,380,1,380.0
+458,Trichotillomania (Hair Pulling) Disorder,2019Q2,140,1,140.0
+459,Trichotillomania (Hair Pulling) Disorder,2019Q3,1115,2,557.5
+460,Trichotillomania (Hair Pulling) Disorder,2019Q4,915,3,305.0
+461,Trichotillomania (Hair Pulling) Disorder,2020Q1,2557,3,852.3333333333334
+462,Trichotillomania (Hair Pulling) Disorder,2020Q2,2471,3,823.6666666666666
+463,Trichotillomania (Hair Pulling) Disorder,2020Q3,768,3,256.0
+464,Trichotillomania (Hair Pulling) Disorder,2020Q4,288,2,144.0
